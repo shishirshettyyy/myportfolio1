@@ -1,0 +1,130 @@
+body,
+h1,
+h2,
+h3,
+p,
+ul,
+li {
+    padding: 0;
+    margin: 0;
+}
+
+.header {
+    margin: 0%;
+    padding: 0%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    color: antiquewhite;
+    background-color: rgb(18, 39, 131);
+    display: flex;
+    
+}
+
+
+.main {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(255, 242, 224);
+}
+hr{
+    padding: 0;
+    margin: 0;
+}
+
+.profile {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+h3 {
+    text-align: center;
+    
+
+    color: rgb(61, 55, 55);
+    background-color: antiquewhite;
+}
+
+.technical-skills {
+    background-color: antiquewhite;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #444;
+    color: #fff;
+}
+
+.social-links {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+
+table {
+    width: 100%;
+    margin: 30px 0;
+    border-collapse: collapse;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color:antiquewhite;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+td {
+    background-color: #f9f9f9;
+}
+
+tr:nth-child(even) td {
+    background-color: #f1f1f1; 
+}
+
+tr:hover {
+    background-color: #e2e2e2; 
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+}
+
+@media (max-width: 768px) {
+    table, th, td {
+        display: block;
+        width: 100%;
+    }
+
+    th {
+        background-color:antiquewhite;
+    }
+
+    td {
+        border-top: 1px solid #ddd;
+        text-align: right;
+    }
+
+    td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        text-align: left;
+    }
+
+    td:last-child {
+        border-bottom: 1px solid #ddd;
+    }
+}
